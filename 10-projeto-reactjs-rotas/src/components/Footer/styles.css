@@ -1,0 +1,22 @@
+﻿.footer {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  color: #7b8292;
+  font-size: 0.88rem;
+}
+
+@media (max-width: 640px) {
+  .footer {
+    width: calc(100% - 32px);
+    min-height: 112px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    text-align: center;
+  }
+}
