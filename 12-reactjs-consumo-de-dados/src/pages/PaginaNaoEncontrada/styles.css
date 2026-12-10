@@ -1,0 +1,22 @@
+.not-found-page {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	text-align: center;
+}
+
+.not-found-page h1 {
+	margin-bottom: 10px;
+	font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.not-found-page p {
+	margin-bottom: 32px;
+}
+
+.not-found-page img {
+	width: min(100%, 620px);
+	max-height: 420px;
+	object-fit: contain;
+	border-radius: 8px;
+}

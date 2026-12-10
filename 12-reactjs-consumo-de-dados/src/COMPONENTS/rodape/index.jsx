@@ -4,9 +4,9 @@ export default function Rodape() {
   const anoAtual = new Date().getFullYear();
 
   return (
-    <footer>
-      <p>&copy; {anoAtual} Todos os direitos reservados</p>
-      <p>Senai_Bahia</p>
+    <footer className='site-footer'>
+      <p>&copy; {anoAtual} SENAI Bahia</p>
+      <p>Gestão de clientes</p>
     </footer>
   );
 }

@@ -1,0 +1,79 @@
+.client-list {
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	background: var(--surface);
+	box-shadow: var(--shadow);
+	list-style: none;
+}
+
+.client-item {
+	min-height: 84px;
+	padding: 16px 22px;
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.client-item + .client-item {
+	border-top: 1px solid var(--line);
+}
+
+.client-avatar {
+	width: 42px;
+	height: 42px;
+	flex: 0 0 42px;
+	display: grid;
+	place-items: center;
+	border-radius: 50%;
+	color: var(--accent-dark);
+	background: var(--accent-soft);
+	font-size: 0.95rem;
+	font-weight: 700;
+}
+
+.client-details {
+	min-width: 0;
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.client-details strong {
+	overflow: hidden;
+	color: var(--ink);
+	font-size: 0.92rem;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.client-details span,
+.client-phone {
+	color: var(--muted);
+	font-size: 0.82rem;
+}
+
+.client-phone {
+	padding-left: 18px;
+}
+
+.empty-state {
+	padding: 30px;
+	border: 1px dashed #cbd8ce;
+	border-radius: 8px;
+	text-align: center;
+}
+
+@media (max-width: 540px) {
+	.client-item {
+		padding: 14px;
+		gap: 12px;
+	}
+
+	.client-phone {
+		display: none;
+	}
+}

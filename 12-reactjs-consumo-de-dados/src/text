@@ -1,0 +1,14 @@
+function App() {
+  return (
+    <BrowserRouter>
+      <Cabecalho />
+      <main>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/cadastrar" element={<CadastrarPage />} />
+        </Routes>
+      </main>
+      <Rodape />
+    </BrowserRouter>
+  );
+}
